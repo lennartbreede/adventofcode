@@ -16,17 +16,17 @@ fn sort_input_by_frequency(input: &str) -> Vec<usize> {
 }
 
 fn part1(input: &str) -> usize {
-    let mut sorted = sort_input_by_frequency(input);
-    sorted.iter().rev().take(3).product()
+    let numbers = sort_input_by_frequency(input);
+    numbers.iter().rev().take(3).product()
 }
 
 fn part2(input: &str) -> usize {
-    let sorted = sort_input_by_frequency(input);
-    sorted.iter().take(3).product()
+    let numbers = sort_input_by_frequency(input);
+    numbers.iter().take(3).product()
 }
 
 fn main() -> io::Result<()> {
-    let input = aoc_2026::read_input(2026, 1)?;
+    let input = aoc_2026::read_input(1)?;
 
     let start = Instant::now();
     let result = part1(&input);
