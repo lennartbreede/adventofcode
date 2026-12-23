@@ -1,7 +1,7 @@
-from operator import add, sub
 import time
+from operator import add, sub
 
-from aoc_helper import read_input_to_string, start_day
+from aoc_helper import read_input, start_day
 
 DAY = 1
 EXAMPLE = """L68
@@ -39,7 +39,7 @@ def part2(inputdata: str) -> int:
 
 def main():
     start_day(DAY)
-    inputdata = read_input_to_string(DAY)
+    inputdata = read_input(DAY)
 
     assert part1(EXAMPLE) == 3
     start = time.time()
